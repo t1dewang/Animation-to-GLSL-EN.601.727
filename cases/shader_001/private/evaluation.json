@@ -1,0 +1,29 @@
+{
+  "source": {
+    "title": "Cyber Fuji 2020",
+    "author": "Jan Mr\u00f3z (jaszunio15)",
+    "license": "CC BY 3.0",
+    "url": "https://www.shadertoy.com/view/Wt33Wf",
+    "adaptation": "Fuji in Jade and Gold. Adapted with OpenAI Codex using a jade and amber palette and rightward drift for the original cloud shapes."
+  },
+  "timeline": "open",
+  "timeline_source": "glsl",
+  "duration_seconds": "12",
+  "duration_source": "default",
+  "rgb_ssim": {
+    "hidden_seconds": [
+      "6/5",
+      "18/5",
+      "361/60",
+      "42/5",
+      "54/5"
+    ],
+    "after_clip_seconds": [
+      "66/5",
+      "78/5",
+      "1081/60",
+      "102/5",
+      "114/5"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source": {
+    "title": "Raymarching - Primitives",
+    "author": "Inigo Quilez (iq)",
+    "license": "MIT",
+    "url": "https://www.shadertoy.com/view/Xds3zN"
+  },
+  "timeline": "open",
+  "timeline_source": "glsl",
+  "duration_seconds": "12",
+  "duration_source": "default",
+  "rgb_ssim": {
+    "hidden_seconds": [
+      "6/5",
+      "18/5",
+      "361/60",
+      "42/5",
+      "54/5"
+    ],
+    "after_clip_seconds": [
+      "66/5",
+      "78/5",
+      "1081/60",
+      "102/5",
+      "114/5"
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+*.glsl text eol=lf
+*.py text eol=lf
+*.png binary
+*.mp4 binary
+*.pdf binary

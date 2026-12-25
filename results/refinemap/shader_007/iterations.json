@@ -1,0 +1,92 @@
+[
+  {
+    "edit_turn": 3,
+    "render_turn": 4,
+    "shader_version": "58725b806f212e9b",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      32,
+      33,
+      115,
+      116,
+      208,
+      209
+    ],
+    "spatial_mae": 0.09961100615014523,
+    "temporal_mae": 0.00560177431312031,
+    "loss": 0.10521278046326554,
+    "heatmap": "heatmaps/turn_04.png"
+  },
+  {
+    "edit_turn": 5,
+    "render_turn": 6,
+    "shader_version": "7aeb8a553687a070",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      32,
+      33,
+      115,
+      116,
+      208,
+      209
+    ],
+    "spatial_mae": 0.08994355936819172,
+    "temporal_mae": 0.005577686244250787,
+    "loss": 0.0955212456124425,
+    "heatmap": "heatmaps/turn_06.png"
+  },
+  {
+    "edit_turn": 7,
+    "render_turn": 8,
+    "shader_version": "1400b194b03b694d",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      32,
+      33,
+      115,
+      116,
+      208,
+      209
+    ],
+    "spatial_mae": 0.0935649188301864,
+    "temporal_mae": 0.005542661431856694,
+    "loss": 0.0991075802620431,
+    "heatmap": "heatmaps/turn_08.png"
+  },
+  {
+    "edit_turn": 9,
+    "render_turn": 10,
+    "shader_version": "bc186d8720b0498f",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      32,
+      33,
+      115,
+      116,
+      208,
+      209
+    ],
+    "spatial_mae": 0.09345287441751392,
+    "temporal_mae": 0.005926162324497701,
+    "loss": 0.09937903674201162,
+    "heatmap": "heatmaps/turn_10.png"
+  },
+  {
+    "edit_turn": 11,
+    "render_turn": 12,
+    "shader_version": "2e8bd5a686946422",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      32,
+      33,
+      115,
+      116,
+      208,
+      209
+    ],
+    "spatial_mae": 0.08501829157588962,
+    "temporal_mae": 0.005896551984991527,
+    "loss": 0.09091484356088116,
+    "heatmap": "heatmaps/turn_12.png"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "case": "shader_008",
+  "method": "baseline_motion",
+  "status": "budget_exhausted",
+  "timeline": "loop",
+  "duration_seconds": "37",
+  "reference_sha256": "d2b74d0a5159d1cd31374024ce7f180bfb35bbb19e21eb8dfe22a757ec6d8a51",
+  "submitted_sha256": null,
+  "mean_ssim": 0.0,
+  "mean_raft_ofe": null,
+  "reason": "The validation render timed out on the last turn. No shader was submitted."
+}

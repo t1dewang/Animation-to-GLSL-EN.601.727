@@ -1,0 +1,55 @@
+{
+  "case": "shader_006",
+  "method": "refinemap",
+  "status": "submitted",
+  "timeline": "loop",
+  "duration_seconds": "20",
+  "duration_source": "glsl",
+  "optical_flow": {
+    "model": "raft_large",
+    "weights": "C_T_SKHT_V2",
+    "updates": 12,
+    "step_seconds": "1/60",
+    "units": "px",
+    "resolution": [
+      640,
+      360
+    ]
+  },
+  "frames": [
+    {
+      "time_fraction_seconds": "121/60",
+      "time_seconds": 2.0166666666666666,
+      "rgb_ssim": 0.7673599123954773,
+      "raft_ofe": 1.6403816331989443
+    },
+    {
+      "time_fraction_seconds": "361/60",
+      "time_seconds": 6.016666666666667,
+      "rgb_ssim": 0.21462315320968628,
+      "raft_ofe": 8.862958141331907
+    },
+    {
+      "time_fraction_seconds": "601/60",
+      "time_seconds": 10.016666666666667,
+      "rgb_ssim": 0.3527175486087799,
+      "raft_ofe": 0.34980427311668283
+    },
+    {
+      "time_fraction_seconds": "841/60",
+      "time_seconds": 14.016666666666667,
+      "rgb_ssim": 0.020136592909693718,
+      "raft_ofe": 0.0146774172012107
+    },
+    {
+      "time_fraction_seconds": "1081/60",
+      "time_seconds": 18.016666666666666,
+      "rgb_ssim": 0.3218037784099579,
+      "raft_ofe": 2.5051466489133003
+    }
+  ],
+  "mean_ssim": 0.335328197106719,
+  "mean_raft_ofe": 2.674593622752409,
+  "submitted_sha256": "0e778b09349bac689c316c44016caf77fcf000a0131ce5d4a8f0c7229085c2f6",
+  "reference_sha256": "6e45a71351f565e397481f0d3b84394d3598eeff8e4211b4bc7bb5c2249c7e81"
+}

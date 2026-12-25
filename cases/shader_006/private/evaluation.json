@@ -1,0 +1,24 @@
+{
+  "source": {
+    "title": "[TDF2017] Schottky Waltz",
+    "author": "soma_arc",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "url": "https://www.shadertoy.com/view/XslyzH",
+    "provenance": "Unmodified Image pass from the public archive. License as stated in the GLSL header.",
+    "archive_url": "https://github.com/Vipitis/shadertoys-dataset/blob/main/data/annotated/20k_2017-02.jsonl#L148"
+  },
+  "timeline": "loop",
+  "timeline_source": "glsl",
+  "duration_seconds": "20",
+  "duration_source": "glsl",
+  "rgb_ssim": {
+    "hidden_seconds": [
+      "121/60",
+      "361/60",
+      "601/60",
+      "841/60",
+      "1081/60"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source": {
+    "title": "Tiny Xmas",
+    "author": "Espeset",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "url": "https://www.shadertoy.com/view/7cjczd",
+    "adaptation": "Adapted from the user-supplied Image shader with OpenAI Codex. The clip covers the first 21 seconds and restarts when the particles finish dispersing. Procedural noise replaces the iChannel0 moon texture. Initialization and evaluation order are explicit for WebGL2 and wgpu."
+  },
+  "timeline": "loop",
+  "timeline_source": "glsl",
+  "duration_seconds": "21",
+  "duration_source": "glsl",
+  "rgb_ssim": {
+    "hidden_seconds": [
+      "21/10",
+      "63/10",
+      "631/60",
+      "147/10",
+      "189/10"
+    ]
+  }
+}

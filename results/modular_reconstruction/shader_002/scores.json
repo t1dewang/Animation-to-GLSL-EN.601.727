@@ -1,0 +1,89 @@
+{
+  "case": "shader_002",
+  "method": "modular_reconstruction",
+  "status": "submitted",
+  "timeline": "open",
+  "duration_seconds": "12",
+  "duration_source": "default",
+  "optical_flow": {
+    "model": "raft_large",
+    "weights": "C_T_SKHT_V2",
+    "updates": 12,
+    "step_seconds": "1/60",
+    "units": "px",
+    "resolution": [
+      640,
+      360
+    ]
+  },
+  "frames": [
+    {
+      "time_fraction_seconds": "6/5",
+      "time_seconds": 1.2,
+      "rgb_ssim": 0.6929747462272644,
+      "raft_ofe": 0.48380901372331553
+    },
+    {
+      "time_fraction_seconds": "18/5",
+      "time_seconds": 3.6,
+      "rgb_ssim": 0.6873865127563477,
+      "raft_ofe": 0.3062915169043388
+    },
+    {
+      "time_fraction_seconds": "361/60",
+      "time_seconds": 6.016666666666667,
+      "rgb_ssim": 0.6885265707969666,
+      "raft_ofe": 0.38097356262225895
+    },
+    {
+      "time_fraction_seconds": "42/5",
+      "time_seconds": 8.4,
+      "rgb_ssim": 0.6717256903648376,
+      "raft_ofe": 0.35884672323888805
+    },
+    {
+      "time_fraction_seconds": "54/5",
+      "time_seconds": 10.8,
+      "rgb_ssim": 0.6711854934692383,
+      "raft_ofe": 0.4576586217801194
+    }
+  ],
+  "mean_ssim": 0.682359802722931,
+  "mean_raft_ofe": 0.3975158876537842,
+  "after_clip_frames": [
+    {
+      "time_fraction_seconds": "66/5",
+      "time_seconds": 13.2,
+      "rgb_ssim": 0.6816186308860779,
+      "raft_ofe": 0.3486196694290714
+    },
+    {
+      "time_fraction_seconds": "78/5",
+      "time_seconds": 15.6,
+      "rgb_ssim": 0.6738823056221008,
+      "raft_ofe": 0.35779237720785056
+    },
+    {
+      "time_fraction_seconds": "1081/60",
+      "time_seconds": 18.016666666666666,
+      "rgb_ssim": 0.6924793124198914,
+      "raft_ofe": 0.2508653828816309
+    },
+    {
+      "time_fraction_seconds": "102/5",
+      "time_seconds": 20.4,
+      "rgb_ssim": 0.6897684931755066,
+      "raft_ofe": 0.5123609941936306
+    },
+    {
+      "time_fraction_seconds": "114/5",
+      "time_seconds": 22.8,
+      "rgb_ssim": 0.6681494116783142,
+      "raft_ofe": 0.7828008392190946
+    }
+  ],
+  "after_clip_mean_ssim": 0.6811796307563782,
+  "after_clip_mean_raft_ofe": 0.45048785258625557,
+  "submitted_sha256": "1309bd243ff2b1fc262d0bf020444f54771598d41bf055837269ff7dd18feb3b",
+  "reference_sha256": "973043a2b4ad06a362fdb1840e087be7e1cd70546059b9bdf1ceee0c84b7b3a0"
+}

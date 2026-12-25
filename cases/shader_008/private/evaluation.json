@@ -1,0 +1,23 @@
+{
+  "source": {
+    "title": "ED-209",
+    "author": "dean_the_coder",
+    "license": "CC BY-NC-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "url": "https://www.shadertoy.com/view/wsGczG",
+    "adaptation": "Adapted with OpenAI Codex from the user-supplied Image shader. The first four shots retain their original timing and fades. The clip restarts at 37 seconds, omitting the fifth shot. License as stated in the supplied GLSL header."
+  },
+  "timeline": "loop",
+  "timeline_source": "glsl",
+  "duration_seconds": "37",
+  "duration_source": "glsl",
+  "rgb_ssim": {
+    "hidden_seconds": [
+      "37/10",
+      "111/10",
+      "1111/60",
+      "259/10",
+      "333/10"
+    ]
+  }
+}

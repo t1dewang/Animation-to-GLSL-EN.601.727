@@ -1,0 +1,84 @@
+{
+  "source": "Offline replay of submitted.glsl on the fixed public frames",
+  "shader_version": "def97a21805f5a2b",
+  "logged_render_turn": 8,
+  "objective": "rgb_mae_plus_adjacent_delta_mae_v1",
+  "ids": [
+    31,
+    32,
+    109,
+    110,
+    198,
+    199
+  ],
+  "reference_sha256": "4188b3dbd02baee80e49f947f9af05ba8a1be21f3d28d8b04d5733320c664286",
+  "loss": 0.29782091578915515,
+  "spatial_mae": 0.160618475399419,
+  "temporal_mae": 0.13720244038973614,
+  "frame_mae": [
+    0.023346586782861292,
+    0.012253523284313724,
+    0.24363646060275962,
+    0.36474152936637616,
+    0.1604451593137255,
+    0.15928759304647785
+  ],
+  "adjacent_pairs": [
+    [
+      31,
+      32
+    ],
+    [
+      109,
+      110
+    ],
+    [
+      198,
+      199
+    ]
+  ],
+  "changes": [
+    {
+      "ids": [
+        31,
+        32
+      ],
+      "mae": 0.02322120665395788,
+      "reference_change": 0.10178691789215685,
+      "candidate_change": 0.10954916712055192
+    },
+    {
+      "ids": [
+        109,
+        110
+      ],
+      "mae": 0.3570476182371096,
+      "reference_change": 0.2971741898148148,
+      "candidate_change": 0.12590188702795932
+    },
+    {
+      "ids": [
+        198,
+        199
+      ],
+      "mae": 0.031338496278140886,
+      "reference_change": 0.0,
+      "candidate_change": 0.031338496278140886
+    }
+  ],
+  "worst_frame": 110,
+  "worst_tile": {
+    "xyxy": [
+      213,
+      120,
+      426,
+      240
+    ],
+    "mae": 0.433697617805599,
+    "rgb_bias": [
+      -0.025643008377059743,
+      -0.2948129737027832,
+      -0.45107260118444875
+    ]
+  }
+}

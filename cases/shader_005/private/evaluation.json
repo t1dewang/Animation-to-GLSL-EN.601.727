@@ -1,0 +1,23 @@
+{
+  "source": {
+    "title": "[SIG15] Mario World 1-1",
+    "author": "knarkowicz",
+    "license": "CC BY-NC-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "url": "https://www.shadertoy.com/view/XtlSD7",
+    "adaptation": "OpenAI Codex adapted the user-supplied Image pass to loop the first 21 seconds, including the title and the landing after the stomp. Version C removes the CRT effects and scales the scene by 1.6x (400 x 225 logical pixels at 640 x 360). No Sound pass."
+  },
+  "timeline": "loop",
+  "timeline_source": "glsl",
+  "duration_seconds": "21",
+  "duration_source": "glsl",
+  "rgb_ssim": {
+    "hidden_seconds": [
+      "21/10",
+      "63/10",
+      "631/60",
+      "147/10",
+      "189/10"
+    ]
+  }
+}

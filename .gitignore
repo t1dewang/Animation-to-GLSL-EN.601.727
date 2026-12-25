@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+/runs/
+/reports/*/Report.local.md
+/AGENTS.md

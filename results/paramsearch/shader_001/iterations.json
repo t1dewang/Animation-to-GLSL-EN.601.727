@@ -1,0 +1,87 @@
+[
+  {
+    "edit_turn": 3,
+    "render_turn": 4,
+    "shader_version": "703653eaa8a13b2f",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      18,
+      19,
+      65,
+      66,
+      118,
+      119
+    ],
+    "spatial_mae": 0.10012939039427499,
+    "temporal_mae": 0.07989904268034374,
+    "loss": 0.18002843307461874
+  },
+  {
+    "edit_turn": 5,
+    "render_turn": 6,
+    "shader_version": "a0048d35d400187c",
+    "matches_submission": true,
+    "fixed_frame_ids": [
+      18,
+      19,
+      65,
+      66,
+      118,
+      119
+    ],
+    "spatial_mae": 0.08803415770243284,
+    "temporal_mae": 0.07625939731602517,
+    "loss": 0.164293555018458
+  },
+  {
+    "edit_turn": 7,
+    "render_turn": 8,
+    "shader_version": "c5d0323960cb2f12",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      18,
+      19,
+      65,
+      66,
+      118,
+      119
+    ],
+    "spatial_mae": 0.08810176958514887,
+    "temporal_mae": 0.07621763608992979,
+    "loss": 0.16431940567507866
+  },
+  {
+    "edit_turn": 9,
+    "render_turn": 10,
+    "shader_version": "615085ce4d87e349",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      18,
+      19,
+      65,
+      66,
+      118,
+      119
+    ],
+    "spatial_mae": 0.09291500714869282,
+    "temporal_mae": 0.08732783186577102,
+    "loss": 0.18024283901446383
+  },
+  {
+    "edit_turn": 11,
+    "render_turn": 12,
+    "shader_version": "7d84bc98478a6235",
+    "matches_submission": false,
+    "fixed_frame_ids": [
+      18,
+      19,
+      65,
+      66,
+      118,
+      119
+    ],
+    "spatial_mae": 0.09179332429345195,
+    "temporal_mae": 0.08544251354091019,
+    "loss": 0.17723583783436214
+  }
+]

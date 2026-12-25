@@ -1,0 +1,8 @@
+{
+  "case": "shader_008",
+  "framework": "baseline_motion_batch",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "medium",
+  "max_calls": 16,
+  "default_duration_seconds": 12
+}
